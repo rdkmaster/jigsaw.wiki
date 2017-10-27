@@ -1,0 +1,3 @@
+### Jigsaw comp game 2017 - Rules
+
+to be continued...
