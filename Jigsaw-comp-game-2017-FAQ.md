@@ -11,7 +11,7 @@
 
 #### 如何报名参赛？
 
-通过下面两个方式：
+可通过下面两个方式报名：
 
 - 单击这里[创建一个issue](https://github.com/rdkmaster/jigsaw/issues/new)，标题写上`[jigsaw comp game 2017] 报名参赛`，issue的内容可以写上你或者你的团队的简介，并留下你的常用email。后续赛程相关信息，我们会通过这个email和你联系。
 - 直接给`chen.xu8@zte.com.cn`发送email，标题写上`[jigsaw comp game 2017] 报名参赛`，email的内容可以写上你或者你的团队的简介。
