@@ -4,6 +4,7 @@
 - [如何报名参赛？](#%E5%A6%82%E4%BD%95%E6%8A%A5%E5%90%8D%E5%8F%82%E8%B5%9B)
 - [如何给参赛者记分？记分的规则是什么？](#%E5%A6%82%E4%BD%95%E7%BB%99%E5%8F%82%E8%B5%9B%E8%80%85%E8%AE%B0%E5%88%86%E8%AE%B0%E5%88%86%E7%9A%84%E8%A7%84%E5%88%99%E6%98%AF%E4%BB%80%E4%B9%88)
 - [大赛的奖励是什么？](#%E5%A6%82%E4%BD%95%E6%8A%A5%E5%90%8D%E5%8F%82%E8%B5%9B)
+- [如何提交代码？](#%E5%A6%82%E4%BD%95%E6%8F%90%E4%BA%A4%E4%BB%A3%E7%A0%81)
 
 ### FAQ
 
@@ -16,7 +17,7 @@
 可通过下面两个方式报名：
 
 - 单击这里[创建一个issue](https://github.com/rdkmaster/jigsaw/issues/new)，标题写上`[jigsaw comp game 2017] 报名参赛`，issue的内容可以写上你或者你的团队的简介，并留下你的常用email。后续赛程相关信息，我们会通过这个email和你联系。
-- 直接给`chen.xu8@zte.com.cn`发送email，标题写上`[jigsaw comp game 2017] 报名参赛`，email的内容可以写上你或者你的团队的简介。
+- 直接给`chen.xu8@zte.com.cn`发送email，标题写上`[jigsaw comp game 2017] 报名参赛`，**email的内容必须留下你的github账号名**，其他的可选信息包括你或者你的团队的简介，或者其他人和你想告诉我们的信息。
 
 #### 如何给参赛者记分？记分的规则是什么？
 
@@ -41,4 +42,13 @@
 - 三等奖3名，现金500元，对应的正明证书等其他；
 
 
-#### 
+#### 如何提交代码？
+
+参赛者通过Github标准的Fork + Pull Request的方式来提交参赛代码，要求
+
+1. PR的标题类似这样的：`[jigsaw comp game 2017] implements JigsawRate and JigsawSteps component`。
+2. PR的内容包含你这个PR所解决的哪些issue，例如 `fixes #257, #257`，其他可选的信息包括：你认为对我们review这个PR的代码有帮助的信息。
+
+提交代码的过程和平时你参与他人的开源工程的过程完全一样。对于这个过程不熟悉的同学，可以参考github的官方说明，或者我找了一份[汉语版的说明](http://www.worldhello.net/gotgithub/04-work-with-others/010-fork-and-pull.html)，虽然上面的配图有点老了，不过流程基本上是一致的。
+
+在Jigsaw的[pull request页](https://github.com/rdkmaster/jigsaw/pulls)中看到你的PR，表示提交代码成功。
