@@ -46,7 +46,9 @@ webdriver-manager start
 
  - specs,要测试的e2e文件地址
  - baseUrl,访问测试网页url，后面e2e的url都会自动加上此url
- - multiCapabilities，可以配多个浏览器驱动信息
+ - framework，e2e测试的语言框架
+ - capabilities，配置浏览器驱动
+ - multiCapabilities，配多个浏览器驱动信息
  - ......
 
 jigsaw的protractor配置<https://github.com/rdkmaster/jigsaw/blob/master/protractor.conf.js>
