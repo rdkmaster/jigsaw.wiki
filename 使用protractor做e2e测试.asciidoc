@@ -1,0 +1,72 @@
+# 环境搭建
+
+## 安装protractor
+
+命令行执行：
+
+```
+ npm install protractor -g
+```
+
+npm会自动安装在：
+```
+C:\Users\你的用户名\AppData\Roaming\npm\node_modules\protractor
+```
+
+## selenium服务
+
+命令行执行：
+
+```
+webdriver-manager update
+```
+
+中兴内网要加代理：
+```
+webdriver-manager --proxy http://proxy.zte.com.cn:80 update
+```
+
+下载完成会看下，selenium驱动安装在protractor目录下的：
+
+```
+\node_modules\webdriver-manager\selenium
+```
+
+然后命令行启动selenium服务：
+
+```
+webdriver-manager start
+```
+
+## 配置信息
+
+在你的项目根目录下新建文件`protractor.conf.json`
+
+ - specs,要测试的e2e文件地址
+ - baseUrl,访问测试网页url，后面e2e的url都会自动加上此url
+ - multiCapabilities，可以配多个浏览器驱动信息
+ - ......
+
+jigsaw的protractor配置<https://github.com/rdkmaster/jigsaw/blob/master/protractor.conf.js>
+
+protractor的更多配置信息可以参考<https://github.com/angular/protractor/blob/master/lib/config.ts>
+
+## 执行e2e测试
+
+首先启动我们要测试的网站，保证能够访问;
+
+然后把我们要测试的的基础网站，一般是host+port，配到`protractor.conf.json`的baseUrl中;
+
+最后在项目的根目录下的命令行执行：
+
+```
+protractor
+```
+
+如果没错的话，接下来会弹出测试浏览器框，里面可以看到自动化测试了。
+
+# jasmine语法
+
+我们的e2e测试用例采用的是jasmine;
+
+jasmine语法可以参考<https://jasmine.github.io/edge/introduction>
