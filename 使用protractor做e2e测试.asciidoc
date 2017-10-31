@@ -102,6 +102,6 @@ step-2：新建update-config.json文件，把下面的内容粘贴进去
 }
 ```
 
-> 注意修改你的用户名和chromedriver的驱动版本
+> 注意修改你的用户名和chromedriver的版本
 
 
