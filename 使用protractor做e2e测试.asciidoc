@@ -74,3 +74,7 @@ protractor
 我们的e2e测试用例采用的是jasmine框架;
 
 jasmine语法可以参考<https://jasmine.github.io/edge/introduction>
+
+# protractor api
+
+有外网条件的同学可以访问<http://www.protractortest.org/#/api>
