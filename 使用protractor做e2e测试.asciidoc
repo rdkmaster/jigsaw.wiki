@@ -44,8 +44,8 @@ webdriver-manager start
 
 在你的项目根目录下新建文件 `protractor.conf.json`
 
- - specs,要测试的e2e文件地址
- - baseUrl,访问测试网页url，后面e2e的url都会自动加上此url
+ - specs，要测试的e2e文件地址
+ - baseUrl，访问测试网页url，后面e2e的url都会自动加上此url
  - framework，e2e测试的语言框架
  - capabilities，配置浏览器驱动
  - multiCapabilities，配多个浏览器驱动信息
