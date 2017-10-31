@@ -40,7 +40,7 @@ webdriver-manager start
 
 ## 配置信息
 
-在你的项目根目录下新建文件`protractor.conf.json`
+在你的项目根目录下新建文件 `protractor.conf.json`
 
  - specs,要测试的e2e文件地址
  - baseUrl,访问测试网页url，后面e2e的url都会自动加上此url
