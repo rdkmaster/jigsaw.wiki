@@ -69,12 +69,17 @@ protractor
 
 如果没错的话，接下来会弹出测试浏览器框，里面可以看到自动化测试了。
 
-# jasmine语法
+# Jasmine语法
 
 我们的e2e测试用例采用的是jasmine框架;
 
 jasmine语法可以参考<https://jasmine.github.io/edge/introduction>
 
-# protractor api
+# Protractor API
 
 有外网条件的同学可以访问<http://www.protractortest.org/#/api>
+
+# 常见问题
+
+
+
