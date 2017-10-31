@@ -83,6 +83,7 @@ jasmine语法可以参考<https://jasmine.github.io/edge/introduction>
 
 ### 执行protractor时，报找不到update-config.json这个文件
 这主要由于本地的网络环境不稳定引起的，此时你可以再执行一次 `webdriver-manager update`,如果运气好的话，你可以下到update-config.json文件。如果你下不到，就按照下面的操作来吧：
+
 step-1：打开
 
 ```
