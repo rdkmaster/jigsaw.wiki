@@ -26,7 +26,7 @@ webdriver-manager update
 webdriver-manager --proxy http://proxy.zte.com.cn:80 update
 ```
 
-下载完成会看下，selenium驱动安装在protractor目录下的：
+下载完成后，可以在protractor目录下的看到selenium驱动：
 
 ```
 \node_modules\webdriver-manager\selenium
