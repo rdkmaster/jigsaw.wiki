@@ -81,6 +81,27 @@ jasmine语法可以参考<https://jasmine.github.io/edge/introduction>
 
 ## 常见问题
 
+### 执行protractor时，报找不到update-config.json这个文件
+这主要由于本地的网络环境不稳定引起的，此时你可以再执行一次 `webdriver-manager update`,如果运气好的话，你可以下到update-config.json文件。如果你下不到，就按照下面的操作来吧：
+step-1：打开
 
+```
+C:\Users\你的用户名\AppData\Roaming\npm\node_modules\protractor\node_modules\webdriver-manager\selenium
+```
+
+step-2：新建update-config.json文件，把下面的内容粘贴进去
+
+```
+{
+    "chrome": {
+        "last": "C:\\Users\\你的用户名\\AppData\\Roaming\\npm\\node_modules\\protractor\\node_modules\\webdriver-manager\\selenium\\chromedriver_2.33.exe",
+        "all": [
+            "C:\\Users\\你的用户名\\AppData\\Roaming\\npm\\node_modules\\protractor\\node_modules\\webdriver-manager\\selenium\\chromedriver_2.33.exe"
+        ]
+    }
+}
+```
+
+> 注意修改你的用户名和chromedriver的驱动版本
 
 
