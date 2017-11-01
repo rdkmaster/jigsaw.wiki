@@ -51,6 +51,8 @@
 
 #### 如何提交代码？
 
+##### 通过github提交（推荐）
+
 参赛者通过Github标准的Fork + Pull Request的方式来提交参赛代码，要求
 
 1. PR的标题类似这样的：`[jigsaw comp game 2017] implements JigsawRate and JigsawSteps component`。
@@ -59,6 +61,10 @@
 提交代码的过程和平时你参与他人的开源工程的过程完全一样。对于这个过程不熟悉的同学，可以参考github的官方说明，或者我找了一份[汉语版的说明](http://www.worldhello.net/gotgithub/04-work-with-others/010-fork-and-pull.html)，虽然上面的配图有点老了，不过流程基本上是一致的。
 
 在Jigsaw的[pull request页](https://github.com/rdkmaster/jigsaw/pulls)中看到你的PR，表示提交代码成功。
+
+##### 在中兴内网提交代码
+
+考虑到一些神奇的原因github会打不开，中兴内网的同学可以将代码提交到这个工程 <http://gitlab.zte.com.cn/10045812/jigsaw>
 
 #### 参赛代码的公共要求是什么？
 
