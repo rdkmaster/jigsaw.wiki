@@ -24,6 +24,8 @@
 - 单击这里[创建一个issue](https://github.com/rdkmaster/jigsaw/issues/new)，标题写上`[jigsaw comp game 2017] 报名参赛`，issue的内容可以写上你或者你的团队的简介，并留下你的常用email。后续赛程相关信息，我们会通过这个email和你联系。
 - 直接给`chen.xu8@zte.com.cn`发送email，标题写上`[jigsaw comp game 2017] 报名参赛`，**email的内容必须留下你的github账号名**，其他的可选信息包括你或者你的团队的简介，或者其他人和你想告诉我们的信息。
 
+注意：大赛只通过`chen.xu8@zte.com.cn`或者`chenxucc@qq.com`这2个email和你联系，请无视其他email账号的邮件，以免上当。
+
 ## 如何给参赛者记分？记分的规则是什么？
 
 大赛一共设计了[6个赛题](https://github.com/rdkmaster/jigsaw/issues?utf8=%E2%9C%93&q=jigsaw%20comp%20game%202017%20%E8%B5%9B%E9%A2%98)，每个赛题都有对应的难度系数。详细的记分规则是这样的：
