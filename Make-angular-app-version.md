@@ -1,0 +1,7 @@
+## 自动制作脚本流程
+ - 安装nodejs v6.x
+ - 配置npm镜像，[详情](https://github.com/rdkmaster/jigsaw/blob/master/docs/how-to-use-npm-mirror-inside-of-zte/index.md
+)
+ - 在app目录下执行`npm install`，下载包依赖
+ - 运行 `sh node_modules/.bin/ng build -aot -prod --base-href='/rdk/app/xxx/'`，`base-href`为公共的url
+ - dist下的文件即为最终的产品，拷贝到需要的地方
