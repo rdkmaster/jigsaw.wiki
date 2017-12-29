@@ -1,4 +1,4 @@
-## 制作版本流程
+## 制作Angular App版本流程
  - 安装nodejs v6.x
  - 配置npm镜像，[详情](https://github.com/rdkmaster/jigsaw/blob/master/docs/how-to-use-npm-mirror-inside-of-zte/index.md
 )
