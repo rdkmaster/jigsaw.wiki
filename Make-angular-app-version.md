@@ -4,4 +4,4 @@
 )
  - 在app目录下执行`npm install`，下载包依赖
  - 运行 `sh node_modules/.bin/ng build -aot -prod --base-href='/rdk/app/xxx/'`，`base-href`为公共的url
- - dist下的文件即为最终的产品，拷贝到需要的地方
+ - dist下的文件即为最终的产品，要拷贝到服务里，文件路径要和配的`base-href`一致，浏览器访问地址是 host:port/rdk/app/xxx/
