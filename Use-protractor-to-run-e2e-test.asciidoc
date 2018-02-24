@@ -105,7 +105,7 @@ step-2：新建update-config.json文件，把下面的内容粘贴进去
 
 > 注意修改你的用户名和chromedriver的版本
 
-### start的时候报错
+### webdriver-manager start的时候报错
 
 ```
 events.js:183
@@ -128,6 +128,6 @@ Error: getaddrinfo EAI_AGAIN selenium-release.storage.googleapis.com:443
     at errnoException (dns.js:55:15)
     at GetAddrInfoReqWrap.onlookup [as oncomplete] (dns.js:92:26)
 ```
-解决方法：在浏览器打开对应的url，把xml拷贝到本地
-
+解决方法：在浏览器打开对应的url，把xml拷贝到本地;
+另一个解决办法：不用执行webdriver-manager start，直接执行protractor，protractor会判断是否有webdriver server，没有时，protractor会自动帮我们启动
 
