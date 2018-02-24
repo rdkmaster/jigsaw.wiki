@@ -105,4 +105,29 @@ step-2：新建update-config.json文件，把下面的内容粘贴进去
 
 > 注意修改你的用户名和chromedriver的版本
 
+### start的时候报错
+
+```
+events.js:183
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: getaddrinfo EAI_AGAIN chromedriver.storage.googleapis.com:443
+    at Object._errnoException (util.js:1022:11)
+    at errnoException (dns.js:55:15)
+    at GetAddrInfoReqWrap.onlookup [as oncomplete] (dns.js:92:26)
+```
+
+```
+events.js:183
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: getaddrinfo EAI_AGAIN selenium-release.storage.googleapis.com:443
+    at Object._errnoException (util.js:1022:11)
+    at errnoException (dns.js:55:15)
+    at GetAddrInfoReqWrap.onlookup [as oncomplete] (dns.js:92:26)
+```
+解决方法：在浏览器打开对应的url，把xml拷贝到本地
+
 
