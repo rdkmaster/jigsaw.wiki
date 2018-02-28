@@ -1,20 +1,7 @@
+## Table
+
 ### table的filter
 TableData只有LocalPagableTabelData和PagableTableData有filter功能
-
-### 国际化组件初始属性instant方法无法生效
-https://github.com/rdkmaster/jigsaw/issues/499
-
-### 国际化设置词条时setTranslation时，后面的会覆盖前面的
-shouldMerge属性一定要设置成true，不然会覆盖前面的
-
-### 国际化切换
-模板里的国际化切换，管道里会自动执行，ts中的切换需要手动调instant执行
-
-### 提供商的层级关系
-https://angular.cn/guide/ngmodule-faq#q-root-component-or-module
-
-### 变更检查错误
-加异步
 
 ### table分页数据请求url的处理
 ```
@@ -33,5 +20,25 @@ body:{
 url:"/rdk/service/app/common/paging" // 真正的url会被替换成rdk的
 ```
 get请求会被放在params下的map里面，格式和post的body里是一样的。
+
+## 国际化
+
+### 国际化组件初始属性instant方法无法生效
+https://github.com/rdkmaster/jigsaw/issues/499
+
+### 国际化设置词条时setTranslation时，后面的会覆盖前面的
+shouldMerge属性一定要设置成true，不然会覆盖前面的
+
+### 国际化切换
+模板里的国际化切换，管道里会自动执行，ts中的切换需要手动调instant执行
+
+## 其他
+### 提供商的层级关系
+https://angular.cn/guide/ngmodule-faq#q-root-component-or-module
+
+### 变更检查错误
+加异步
+
+
 
 
