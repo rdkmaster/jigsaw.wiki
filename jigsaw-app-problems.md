@@ -17,5 +17,21 @@ https://angular.cn/guide/ngmodule-faq#q-root-component-or-module
 加异步
 
 ### table分页数据请求url的处理
-url会在分页数据对象中被转成rdk/serve的url
+```
+this.pageable = new PageableTableData(http, {
+            url: 'mock-data/countries', body: {aa: 11, bb: 22}, method: 'post'
+        });
+```
+PageableTableData处理如下：
+post请求
+```
+body:{
+    paging:"{"currentPage":1,"pageSize":20,"totalPage":1,"totalRecord":0}"
+    peerParam:"{"aa":11,"bb":22}"
+    service:"mock-data/countries"  // url的信息会被放到这里
+}
+url:"/rdk/service/app/common/paging" // 真正的url会被替换成rdk的
+```
+get请求会被放在params下的map里面，格式和post的body里是一样的。
+
 
