@@ -43,6 +43,7 @@ shouldMerge属性一定要设置成true，不然会覆盖前面的
 ```
 TranslateHelper.languageChangEvent.subscribe(langInfo => {
     translateService.use(langInfo.curLang);
+    this.prop = this.translateService.instant('xxx');
 });
 ```
 也可通过属性的getter来实时获取国际化的值
