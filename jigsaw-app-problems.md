@@ -39,7 +39,13 @@ https://github.com/rdkmaster/jigsaw/issues/499
 shouldMerge属性一定要设置成true，不然会覆盖前面的
 
 ### 国际化切换
-模板里的国际化切换，管道里会自动执行，ts中的切换需要手动调instant执行
+模板里的国际化切换，管道里会自动执行，ts中的切换需要手动调instant执行，可以监听`TranslateHelper.languageChangEvent`的`TranslateHelper.languageChangEvent`事件，执行切换
+```
+TranslateHelper.languageChangEvent.subscribe(langInfo => {
+    translateService.use(langInfo.curLang);
+});
+```
+
 
 ## 其他
 ### 提供商的层级关系
