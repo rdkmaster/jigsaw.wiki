@@ -45,6 +45,12 @@ TranslateHelper.languageChangEvent.subscribe(langInfo => {
     translateService.use(langInfo.curLang);
 });
 ```
+也可通过属性的getter来实时获取国际化的值
+```
+get prop: string{
+   return this.translateService.instant('xxx');
+}
+```
 
 
 ## 其他
