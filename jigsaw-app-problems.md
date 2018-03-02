@@ -28,7 +28,7 @@ get请求会被放在params下的map里面，格式和post的body里是一样的
 ```
 ExpressionChangedAfterItHasBeenCheckedError: Expression has changed after it was checked. Previous value: 'undefined'. Current value: '[object Object]'.
 ```
-请在初始化的时候`new AdditionalTableData()`
+请在初始化的时候`new AdditionalTableData()`，相关[issue](https://github.com/rdkmaster/jigsaw/issues/501)
 
 ## 国际化
 
