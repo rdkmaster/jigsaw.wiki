@@ -30,6 +30,9 @@ ExpressionChangedAfterItHasBeenCheckedError: Expression has changed after it was
 ```
 请在初始化的时候`new AdditionalTableData()`，相关[issue](https://github.com/rdkmaster/jigsaw/issues/501)
 
+### additionalColumnDefines的说明
+additionalColumnDefines不支持在中间插入列，只支持在两端插入
+
 ## 国际化
 
 ### 国际化组件初始属性instant方法无法生效
