@@ -33,7 +33,7 @@ ExpressionChangedAfterItHasBeenCheckedError: Expression has changed after it was
 ## 国际化
 
 ### 国际化组件初始属性instant方法无法生效
-https://github.com/rdkmaster/jigsaw/issues/499
+相关[issue](https://github.com/rdkmaster/jigsaw/issues/499)
 
 ### 国际化设置词条时setTranslation时，后面的会覆盖前面的
 shouldMerge属性一定要设置成true，不然会覆盖前面的
