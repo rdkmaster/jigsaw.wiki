@@ -1,6 +1,6 @@
 ## Table
 
-### table的filter
+### table的filter功能
 TableData只有LocalPagableTabelData和PagableTableData有filter功能
 
 ### table分页数据请求url的处理
