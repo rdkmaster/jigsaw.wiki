@@ -11,7 +11,7 @@ location /mars_home/ {
     proxy_pass http://localhost:xxx/mars_home; // xxx是端口
 }
 ```
- - 路由配合nginx服务
+ - 路由配合nginx服务（解决刷新页面的问题）
 路由加hash
 ```
     RouterModule.forRoot(routerConfig,
