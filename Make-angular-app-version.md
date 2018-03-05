@@ -11,3 +11,17 @@ location /mars_home/ {
     proxy_pass http://localhost:xxx/mars_home; // xxx是端口
 }
 ```
+ - 路由配合nginx服务
+路由加hash
+```
+    RouterModule.forRoot(routerConfig,
+         {
+             useHash: true
+         }),
+```
+在RDK的nginx.conf里加proxy_pass，类似这样
+```
+location = /mars_home/web {
+    proxy_pass http://localhost:xxx/mars_home/web/index.html; // xxx是端口
+}
+```
