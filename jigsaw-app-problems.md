@@ -33,6 +33,8 @@ ExpressionChangedAfterItHasBeenCheckedError: Expression has changed after it was
 ### additionalColumnDefines的说明
 additionalColumnDefines不支持在中间插入列，只支持在两端插入
 
+
+
 ## 国际化
 
 ### 国际化组件初始属性instant方法无法生效
@@ -57,6 +59,23 @@ TranslateHelper.languageChangEvent.subscribe(langInfo => {
 get prop: string{
    return this.translateService.instant('xxx');
 }
+```
+
+
+## 静态文件
+在.angular-cli.json里面，配置静态文件/文件夹，注意路径是相对于root的
+```
+"root": "src",
+"outDir": "dist",
+"assets": [
+    "assets",
+    "jigsaw/assets",
+    "favicon.ico"
+],
+```
+在代码中http请求时，url写如下
+```
+this.http.get('assets/map/json/china.json')
 ```
 
 
