@@ -1,6 +1,6 @@
 # 目录
 
-- [table](https://github.com/rdkmaster/jigsaw/wiki/Jigsaw-app-FAQ#table)
+- [table](#table)
 - i18n
 - 处理静态文件
 - 其他
