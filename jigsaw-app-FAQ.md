@@ -1,3 +1,9 @@
+##目录
+- table
+- i18n
+- 处理静态文件
+- 其他
+
 ## Table
 
 ### table的filter功能
@@ -35,7 +41,7 @@ additionalColumnDefines不支持在中间插入列，只支持在两端插入
 
 
 
-## 国际化
+## i18n
 
 ### 国际化组件初始属性instant方法无法生效
 相关[issue](https://github.com/rdkmaster/jigsaw/issues/499)
@@ -62,7 +68,7 @@ get prop: string{
 ```
 
 
-## 静态文件
+## 处理静态文件
 在.angular-cli.json里面，配置静态文件/文件夹，注意路径是相对于root的
 ```
 "root": "src",
