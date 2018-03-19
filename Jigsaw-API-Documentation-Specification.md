@@ -7,6 +7,7 @@
 - [文档tag](#%E6%96%87%E6%A1%A3tag)
 - [文档中的变量](#%E6%96%87%E6%A1%A3%E4%B8%AD%E7%9A%84%E5%8F%98%E9%87%8F)
 - [文档中的链接](#%E6%96%87%E6%A1%A3%E4%B8%AD%E7%9A%84%E9%93%BE%E6%8E%A5)
+- [使用文档工具](#%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%E5%B7%A5%E5%85%B7)
 
 ## 文档写在哪？
 
@@ -119,3 +120,17 @@ $var = value3
 文档工具可以将文档中的行内代码块 &#96;ArrayCollection&#96; 和 &#96;GeneralCollection&#96; 加上链接，注意只有行内代码块才会被自动转换。
 
 因此，在编写文档的时候，尽量的给已知类型设置为行内代码块。
+
+## 使用文档工具
+
+执行如下命令
+
+```
+# 我们需要依赖[compodoc](https://github.com/compodoc/compodoc)来生成基础数据
+npm install -g @compodoc/compodoc@1.0.9
+git clone https://github.com/rdkmaster/jigsaw.git
+cd jigsaw
+sh build/scripts/doc-generator/generate.sh /path/to/output/doc
+```
+
+执行成功之后，就会在 `/path/to/output/doc` 目录下生成所需的文档了
