@@ -66,6 +66,7 @@ export interface IAjaxComponentData {
 常用的罗列如下
 - `@param` 用于定义一个方法的参数，语法为 `@param {type} var descriptions`；
 - `@returns` 用于定义一个方法的返回值，语法为 `@returns {type} descriptions`；特别注意，最后有个s！webstorm自动生成的JS标记有时候没有加上s。
+- `@deprecated` 用于标记一个方法、属性、类型等为过时状态。注意这个标记是给IDE用的，由于文档生产工具的问题，这个标记并未能体现到生成的文档中，需要使用`$deprecatedFrom`这个[文档变量](#%E6%96%87%E6%A1%A3%E4%B8%AD%E7%9A%84%E5%8F%98%E9%87%8F)替代。
 
 ## 文档中的变量
 
