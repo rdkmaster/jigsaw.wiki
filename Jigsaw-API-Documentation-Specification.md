@@ -107,7 +107,7 @@ $var = value3
 ```
 ... 这个组件的用法详见[这个demo]($demo=table/renderer) ...
 ```
-其中`$demo=table/renderer`就是文档变量的另一种用法。此外，还有一种变体用法，让它看起来更像一个url：`$demo/table/renderer`。
+其中`$demo=table/renderer`就是文档变量的另一种用法。
 
 ## 文档中的链接
 
