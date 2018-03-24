@@ -103,6 +103,8 @@ $var = value3
     - 允许出现在总体部分、属性部分、方法部分；
     - 必须与`$deprecatedFrom`结伴使用，如果所在区域的文档中未出现`$deprecatedFrom`，则此变量无效；
 
+文档变量还有一个特殊形式：**内联demo链接**。在api文档的行文过程中，有时候需要插入一个demo链接已帮助读者理解文档描述，可以在文档中插入内联demo链接，举例：“...这个组件的用法详见[这个demo]($demo/table/renderer)...”。其中`$demo/table/renderer`是文档变量的一种变体用法。
+
 ## 文档中的链接
 
 同样的，为了减少人编写文档的投入和链接的有效性，文档工具能够自动识别文档中可识别的类型，并自动给加上超链，详见[这个issue](https://github.com/rdkmaster/jigsaw/issues/542)。
