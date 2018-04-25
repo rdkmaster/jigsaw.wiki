@@ -47,6 +47,9 @@ additionalColumnDefines不支持在中间插入列，只支持在两端插入
 ## i18n
 
 ### 国际化组件初始属性instant方法无法生效
+
+词条尽量放在模块的构造函数里，而不是组件的构造函数里，这样可以解决属性初始化和词条设置的顺序问题
+
 相关[issue](https://github.com/rdkmaster/jigsaw/issues/499)
 
 ### 国际化设置词条时setTranslation时，后面的会覆盖前面的
