@@ -53,7 +53,14 @@ additionalColumnDefines不支持在中间插入列，只支持在两端插入
 相关[issue](https://github.com/rdkmaster/jigsaw/issues/499)
 
 ### 国际化设置词条时setTranslation时，后面的会覆盖前面的
-shouldMerge属性一定要设置成true，不然会覆盖前面的
+shouldMerge属性一定要设置成true，不然会覆盖前面的，例如
+
+```
+translateService.setTranslation('zh', {
+    // 你的词条放在这里
+    desc: '这是一个用于演示在Jigsaw如何使用国际化的完整例子。',
+}, true); // <-- 这里一定要为true！！！
+```
 
 ### 国际化切换
 ```
