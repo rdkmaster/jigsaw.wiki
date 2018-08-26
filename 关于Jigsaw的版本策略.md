@@ -43,7 +43,7 @@ Jigsaw采用通用的三段式版本规则，例如一个版本号为 `v1.3.9`�
 - 也可以执行 `npm install @rdkmaster/jigsaw@1.x.x` 来强制安装某个版本的Jigsaw，但这个方式仅限于开发环境，不建议在编译/CI环境下这么做；
 
 ### 相关链接
-如何部署一个Jigsaw应用，[请看这里](https://github.com/rdkmaster/jigsaw/wiki/How-to-build-and-deploy-a-jigsaw-app)
+如何部署一个Jigsaw应用，[请看这里](https://github.com/rdkmaster/jigsaw/wiki/%E5%A6%82%E4%BD%95%E7%BC%96%E8%AF%91%E5%92%8C%E9%83%A8%E7%BD%B2%E4%B8%80%E4%B8%AAJigsaw%E5%BA%94%E7%94%A8)
 
 
 
