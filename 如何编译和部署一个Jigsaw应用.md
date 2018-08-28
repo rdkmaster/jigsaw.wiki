@@ -1,5 +1,5 @@
 ## 制作 Jigsaw App
-- 安装nodejs v6.x
+- 安装nodejs v6.12.x
 - 配置npm镜像，[详情](https://github.com/rdkmaster/jigsaw/blob/master/docs/how-to-use-npm-mirror-inside-of-zte/index.md
 )
 - 在app目录下执行`npm install`，下载包依赖
